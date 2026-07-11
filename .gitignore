@@ -3,3 +3,11 @@
 Thumbs.db
 desktop.ini
 *.log
+
+# Dependencies
+node_modules/
+
+# Package manager files
+package-lock.json.bak
+yarn.lock.bak
+pnpm-lock.yaml.bak
